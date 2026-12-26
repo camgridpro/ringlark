@@ -1,3 +1,3 @@
-# Ringsmith
+# Ringlark
 
-Help and privacy pages of the app: https://camgridpro.github.io/ringsmith/
+Help and privacy pages of the app: https://camgridpro.github.io/ringlark/
